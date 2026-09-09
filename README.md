@@ -1,213 +1,347 @@
 # 👋 Hi, I'm Vanukuru Venkata Sai Yasaswini
 
-### 📊 Power BI Developer | Data Analyst | Business Intelligence
+<p align="center">
 
-I build data-focused solutions that turn raw information into clear dashboards, useful metrics, and business-ready reports. My current focus is Power BI, SQL, Excel, Power Query, DAX, data modeling, and practical analytics projects.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,50:00B4D8,100:F2C811&height=180&section=header&text=Yasaswini%20Vanukuru&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Power%20BI%20Developer%20%7C%20Data%20Analyst&descAlignY=55&descSize=18"/>
 
-> **Focus:** Data → Analysis → Visualization → Business Insight
+</p>
+
+<p align="center">
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:yasaswinivanukuru05@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=yasaswini1804&style=for-the-badge&color=0078D4"/>
+
+</p>
 
 ---
 
-## 🎯 Professional Summary
+# 📊 POWER BI DEVELOPER
 
-B.Tech graduate in Electronics and Instrumentation Engineering, building a career in **Power BI Development, Data Analytics, and Business Intelligence**. I work with Power BI, Power Query, DAX, SQL, and Excel to clean data, build models, create reports, and communicate insights through interactive visualizations.
+> **Turning raw business data into meaningful dashboards, KPIs and actionable insights.**
 
-I am strengthening my skills through hands-on portfolio projects and continuous learning in analytics and BI tools.
+I'm **Vanukuru Venkata Sai Yasaswini**, a B.Tech graduate in Electronics and Instrumentation Engineering building my career in:
+
+**Power BI Developer • Data Analyst • Business Intelligence**
+
+I am focused on building practical analytics projects using **Power BI, SQL, Excel, Power Query and DAX**.
 
 ---
 
-## 📊 Power BI Expertise
+## ⚡ MY BI PROFILE
 
-| Area | Skills |
+| 🎯 Focus | 📊 Skills |
 |---|---|
-| **Visualization** | Interactive dashboards, charts, KPI cards |
-| **Data Transformation** | Power Query, M |
-| **Data Modeling** | Star schema, relationships |
-| **Calculations** | DAX, measures, calculated columns, calculated tables |
-| **Reporting** | Drill-through, bookmarks, tooltips |
-| **Security** | Row-Level Security (RLS) |
+| **Business Intelligence** | Power BI • Dashboard Development • KPI Reporting |
+| **Data Visualization** | Charts • KPI Cards • Interactive Reports |
+| **Data Transformation** | Power Query • ETL • Data Cleaning |
+| **Data Modeling** | Relationships • Star Schema • Data Models |
+| **Calculations** | DAX • Measures • Calculated Columns |
+| **Data Analysis** | SQL • Excel • Business Analysis |
+| **Reporting** | Drill-through • Bookmarks • Tooltips |
 | **Deployment** | Power BI Service |
 
 ---
 
-## 🧰 Data Analytics Stack
+# 🏆 POWER BI SKILLS
 
-### 📊 BI & Visualization
+<p align="center">
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000000)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=ffffff)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=ffffff)
+<img src="https://img.shields.io/badge/POWER%20BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
-### 🗄️ Database & Data
+<img src="https://img.shields.io/badge/POWER%20BI-Service-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=ffffff)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=ffffff)
-![CSV](https://img.shields.io/badge/CSV-Data%20Files-555555?style=for-the-badge)
-![ETL](https://img.shields.io/badge/ETL-Data%20Pipeline-555555?style=for-the-badge)
+<img src="https://img.shields.io/badge/DAX-Measures-0078D4?style=for-the-badge"/>
 
-### 🐍 Programming & Analysis
+<img src="https://img.shields.io/badge/Power%20Query-ETL-00A4EF?style=for-the-badge"/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffffff)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=ffffff)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=ffffff)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+</p>
 
-### 🔧 Tools
+### 📈 Dashboard Development
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=ffffff)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=ffffff)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=ffffff)
+- Interactive dashboards
+- KPI cards
+- Slicers
+- Filters
+- Drill-through
+- Bookmarks
+- Tooltips
+- Dynamic visualizations
+- Business reporting
+
+### 🧠 Data Modeling
+
+- Relationships
+- Fact and dimension tables
+- Star schema concepts
+- Data model design
+- Calculated tables
+
+### 🧮 DAX
+
+- Measures
+- Calculated columns
+- Aggregations
+- Filter context
+- KPI calculations
+- Basic time intelligence
+
+### 🔄 Power Query
+
+- Data cleaning
+- Data transformation
+- ETL
+- Data type correction
+- Duplicate removal
+- Missing-value handling
+- Data validation
+- M Language
 
 ---
 
-# 🚀 Featured Power BI Projects
+# 🗄️ DATA ANALYTICS STACK
 
-> **Portfolio projects:** The projects below are planned portfolio work unless a repository is linked. They are not presented as completed professional experience.
+### 📊 Business Intelligence
 
-### 📊 Sales Performance Dashboard
+<p align="center">
 
-**Objective:** Analyze sales, revenue, profit, products, categories, regions, and performance trends.
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
-**Tools:** Power BI · DAX · Power Query · Excel
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 
-**Key Features:**
-- KPI tracking
-- Interactive slicers and filters
-- Regional and category analysis
-- Time-based performance analysis
-- Drill-through reporting
-- Business insight summary
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
 
-**Skills Demonstrated:** Data Cleaning · Data Modeling · DAX · Data Visualization
+</p>
 
-**Repository:** `YOUR_PROJECT_REPOSITORY_URL`  
+### 🗃️ Database
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+</p>
+
+### 📋 Excel Analytics
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Pivot%20Tables-217346?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/XLOOKUP-217346?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/SUMIFS-217346?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Power%20Query-00A4EF?style=for-the-badge"/>
+
+</p>
+
+---
+
+# 🚀 FEATURED ANALYTICS PROJECTS
+
+> 📌 These are portfolio projects. Completed projects will be linked here as they are built and uploaded.
+
+---
+
+## 📊 01 — SALES PERFORMANCE DASHBOARD
+
+### 🎯 Business Objective
+
+Analyze sales performance across regions, products and categories while monitoring revenue, profit and growth KPIs.
+
+### 🛠️ Tools
+
+`Power BI` `DAX` `Power Query` `Excel`
+
+### 📌 Dashboard Features
+
+- 💰 Total Revenue
+- 📈 Sales Growth
+- 💵 Total Profit
+- 🎯 Profit Margin
+- 🌎 Regional Performance
+- 🛍️ Product Analysis
+- 📅 Monthly Trends
+- 🔎 Interactive Filters
+- 🔄 Drill-through Analysis
+
+### 🧠 Skills
+
+**Data Cleaning → Data Modeling → DAX → Visualization → Business Insights**
+
+**Repository:** `YOUR_PROJECT_REPOSITORY_URL`
+
 **Dashboard:** `YOUR_POWER_BI_REPORT_URL`
 
 ---
 
-### 👥 HR Analytics Dashboard
+## 👥 02 — HR ANALYTICS DASHBOARD
 
-**Objective:** Analyze workforce trends, employee distribution, attrition, and key HR metrics.
+### 🎯 Business Objective
 
-**Tools:** Power BI · DAX · Power Query · Excel
+Analyze workforce data to understand employee distribution, attrition and department-level performance.
 
-**Key Features:**
-- Headcount KPIs
-- Attrition analysis
-- Department and role analysis
-- Employee trend analysis
-- Interactive filtering
+### 🛠️ Tools
 
-**Skills Demonstrated:** Data Transformation · KPI Reporting · Data Modeling · Visualization
+`Power BI` `DAX` `Power Query` `Excel`
 
-**Repository:** `YOUR_PROJECT_REPOSITORY_URL`  
+### 📌 Dashboard Features
+
+- 👤 Total Employees
+- 📉 Attrition Rate
+- 🏢 Department Analysis
+- 👥 Employee Distribution
+- 📅 Hiring Trends
+- 🎯 KPI Tracking
+- 🔎 Interactive Slicers
+
+### 🧠 Skills
+
+**Data Transformation → KPI Reporting → Data Modeling → Visualization**
+
+**Repository:** `YOUR_PROJECT_REPOSITORY_URL`
+
 **Dashboard:** `YOUR_POWER_BI_REPORT_URL`
 
 ---
 
-### 🛒 E-Commerce Sales Dashboard
+## 🛒 03 — E-COMMERCE SALES DASHBOARD
 
-**Objective:** Monitor orders, customers, products, revenue, and sales trends to support business decisions.
+### 🎯 Business Objective
 
-**Tools:** Power BI · DAX · Power Query · SQL
+Analyze orders, customers, products and revenue to identify sales trends and high-performing categories.
 
-**Key Features:**
-- Revenue and order KPIs
-- Product performance
-- Customer analysis
-- Monthly sales trends
-- Category and regional analysis
+### 🛠️ Tools
 
-**Skills Demonstrated:** SQL · ETL · DAX · Data Visualization
+`Power BI` `SQL` `DAX` `Power Query`
 
-**Repository:** `YOUR_PROJECT_REPOSITORY_URL`  
+### 📌 Dashboard Features
+
+- 🛍️ Total Orders
+- 💰 Revenue
+- 👥 Customers
+- 📦 Product Performance
+- 📈 Monthly Trends
+- 🏷️ Category Analysis
+- 🌎 Regional Analysis
+
+### 🧠 Skills
+
+**SQL → ETL → Data Modeling → DAX → Visualization**
+
+**Repository:** `YOUR_PROJECT_REPOSITORY_URL`
+
 **Dashboard:** `YOUR_POWER_BI_REPORT_URL`
 
 ---
 
-### 💰 Financial Performance Dashboard
+## 💰 04 — FINANCIAL PERFORMANCE DASHBOARD
 
-**Objective:** Track revenue, expenses, profit, and financial performance across reporting periods.
+### 🎯 Business Objective
 
-**Tools:** Power BI · DAX · Power Query · Excel
+Monitor revenue, expenses and profitability to provide a clear view of financial performance.
 
-**Key Features:**
-- Revenue and expense KPIs
-- Profitability analysis
-- Period-over-period comparison
-- Category analysis
-- Management reporting
+### 🛠️ Tools
 
-**Skills Demonstrated:** Data Modeling · DAX · KPI Reporting · Business Analysis
+`Power BI` `DAX` `Excel` `Power Query`
 
-**Repository:** `YOUR_PROJECT_REPOSITORY_URL`  
+### 📌 Dashboard Features
+
+- 💰 Revenue
+- 💸 Expenses
+- 📊 Profit
+- 📈 Growth
+- 📅 Monthly Performance
+- 🎯 Financial KPIs
+
+### 🧠 Skills
+
+**Data Cleaning → Modeling → DAX → KPI Reporting**
+
+**Repository:** `YOUR_PROJECT_REPOSITORY_URL`
+
 **Dashboard:** `YOUR_POWER_BI_REPORT_URL`
 
 ---
 
-## 📈 Power BI Dashboard Showcase
+# 🖥️ POWER BI DASHBOARD SHOWCASE
 
-| Dashboard | Focus |
-|---|---|
-| 📊 Sales Dashboard | Revenue, profit, products, regions |
-| 👥 HR Dashboard | Headcount, attrition, workforce trends |
-| 🛒 E-Commerce Dashboard | Orders, customers, products |
-| 💰 Finance Dashboard | Revenue, expenses, profitability |
+<p align="center">
 
-### Dashboard Preview
+### 📊 SALES INTELLIGENCE
 
-![Sales Dashboard](YOUR_IMAGE_URL)
+<img src="YOUR_SALES_DASHBOARD_IMAGE_URL" width="850"/>
 
-![HR Dashboard](YOUR_IMAGE_URL)
-
-![E-Commerce Dashboard](YOUR_IMAGE_URL)
-
-> Replace the image placeholders with screenshots after the dashboards are completed.
+</p>
 
 ---
 
-## 🧮 DAX Skills
+<p align="center">
 
-### Aggregation
+### 👥 HR ANALYTICS
 
-`SUM` · `AVERAGE` · `COUNT` · `DISTINCTCOUNT`
+<img src="YOUR_HR_DASHBOARD_IMAGE_URL" width="850"/>
 
-### Filter Context
+</p>
 
-`CALCULATE` · `FILTER` · `ALL` · `ALLEXCEPT`
+---
 
-### Time Intelligence
+<p align="center">
 
-`DATEADD` · `SAMEPERIODLASTYEAR` · `TOTALYTD` · `TOTALMTD`
+### 🛒 E-COMMERCE ANALYTICS
 
-### Conditional Logic
+<img src="YOUR_ECOMMERCE_DASHBOARD_IMAGE_URL" width="850"/>
 
-`IF` · `SWITCH` · `COALESCE`
+</p>
 
-### Ranking
+> Replace the image placeholders with screenshots of your actual Power BI dashboards.
+
+---
+
+# 🧮 DAX KNOWLEDGE
+
+### 🔢 Aggregations
+
+`SUM` • `AVERAGE` • `COUNT` • `DISTINCTCOUNT`
+
+### 🎯 Filter Context
+
+`CALCULATE` • `FILTER` • `ALL` • `ALLEXCEPT`
+
+### 📅 Time Intelligence
+
+`DATEADD` • `SAMEPERIODLASTYEAR` • `TOTALYTD` • `TOTALMTD`
+
+### 🔀 Conditional Logic
+
+`IF` • `SWITCH` • `COALESCE`
+
+### 🏆 Ranking
 
 `RANKX`
 
-**Focus areas:** measures, calculated columns, calculated tables, filter context, and business KPI calculations.
-
 ---
 
-## 🗄️ SQL Skills
+# 🗄️ SQL KNOWLEDGE
 
-- `SELECT`
-- `WHERE`
-- `GROUP BY`
-- `ORDER BY`
-- `JOIN`
-- Subqueries
-- CTEs
-- Window Functions
-- Aggregations
-- `CASE`
-- Data Cleaning
+| Category | Skills |
+|---|---|
+| **Querying** | SELECT • WHERE • ORDER BY |
+| **Aggregation** | SUM • COUNT • AVG • GROUP BY |
+| **Joins** | INNER JOIN • LEFT JOIN |
+| **Advanced** | Subqueries • CTEs • Window Functions |
+| **Logic** | CASE |
+| **Cleaning** | NULL handling • Duplicate detection |
 
-### Example
+### Example Business Query
 
 ```sql
 SELECT
