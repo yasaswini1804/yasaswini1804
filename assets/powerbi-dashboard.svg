@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Yasaswini Power BI Portfolio Dashboard</title>
+  <desc id="desc">An animated Power BI-style dashboard showing business intelligence skills, project work, and career focus.</desc>
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07101e"/>
+      <stop offset="55%" stop-color="#0a1424"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="yellowGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2c811"/>
+      <stop offset="100%" stop-color="#ffd94a"/>
+    </linearGradient>
+    <linearGradient id="violetGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="cyanGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="barYellow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2c811"/>
+      <stop offset="100%" stop-color="#ffe066"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .label { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 1px; fill: #8fa3bf; }
+    .value { font-family: "Segoe UI", Arial, sans-serif; font-size: 27px; font-weight: 700; fill: #f8fafc; }
+    .value-small { font-family: "Segoe UI", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+    .body { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; fill: #b6c5db; }
+    .muted { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #64748b; }
+    .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #f8fafc; }
+    .subtitle { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; fill: #8fa3bf; }
+    .panel { fill: #0d1828; stroke: #1b2b44; stroke-width: 1; }
+    .tab { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #8fa3bf; }
+    .tab-active { fill: #f2c811; }
+    .fade { animation: fadeUp .8s ease-out both; }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: growX 1.3s cubic-bezier(.2,.8,.2,1) both; }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ringIn 1.1s ease-out both; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .caret { animation: blink 1.1s steps(2, start) infinite; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes growX {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes ringIn {
+      from { opacity: 0; transform: rotate(-90deg) scale(.82); }
+      to { opacity: 1; transform: rotate(-90deg) scale(1); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .35; }
+    }
+    @keyframes blink {
+      0%, 45% { opacity: 1; }
+      46%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <rect width="1200" height="720" rx="28" fill="url(#bgGradient)"/>
+  <rect x="1" y="1" width="1198" height="718" rx="27" fill="none" stroke="#1e2d45"/>
+
+  <g class="fade">
+    <rect x="42" y="32" width="44" height="44" rx="12" fill="#f2c811"/>
+    <rect x="51" y="51" width="7" height="16" rx="2" fill="#0a1424"/>
+    <rect x="61" y="43" width="7" height="24" rx="2" fill="#0a1424"/>
+    <rect x="71" y="47" width="7" height="20" rx="2" fill="#0a1424"/>
+    <text x="102" y="52" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">Yasaswini Analytics</text>
+    <text x="102" y="70" class="subtitle">Power BI Portfolio Dashboard</text>
+    <rect x="930" y="37" width="190" height="34" rx="17" fill="#0d1828" stroke="#1b2b44"/>
+    <circle cx="950" cy="54" r="5" fill="#34d399" class="pulse"/>
+    <text x="964" y="58" class="body" font-size="12">Open to 2026 opportunities</text>
+    <circle cx="1150" cy="54" r="20" fill="#172554" stroke="#f2c811"/>
+    <text x="1150" y="59" text-anchor="middle" fill="#f2c811" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">VY</text>
+  </g>
+
+  <g class="fade" style="animation-delay:.1s">
+    <text x="42" y="106" class="tab tab-active">OVERVIEW</text>
+    <rect x="42" y="114" width="70" height="3" rx="1.5" fill="#f2c811"/>
+    <text x="142" y="106" class="tab">PROJECTS</text>
+    <text x="232" y="106" class="tab">SKILLS</text>
+    <text x="302" y="106" class="tab">CONTACT</text>
+    <line x1="42" y1="126" x2="1158" y2="126" stroke="#1b2b44"/>
+  </g>
+
+  <g class="fade" style="animation-delay:.18s">
+    <rect x="42" y="144" width="270" height="96" rx="16" class="panel"/>
+    <rect x="42" y="144" width="5" height="96" rx="2.5" fill="#f2c811"/>
+    <text x="62" y="170" class="label">PRIMARY TOOL</text>
+    <text x="62" y="204" class="value">Power BI</text>
+    <text x="62" y="224" class="muted">Dashboards, reports, KPI views</text>
+
+    <rect x="330" y="144" width="270" height="96" rx="16" class="panel"/>
+    <rect x="330" y="144" width="5" height="96" rx="2.5" fill="#8b5cf6"/>
+    <text x="350" y="170" class="label">CAREER FOCUS</text>
+    <text x="350" y="204" class="value-small">Data Analyst</text>
+    <text x="350" y="224" class="muted">Power BI and BI roles</text>
+
+    <rect x="618" y="144" width="270" height="96" rx="16" class="panel"/>
+    <rect x="618" y="144" width="5" height="96" rx="2.5" fill="#22d3ee"/>
+    <text x="638" y="170" class="label">GRADUATION</text>
+    <text x="638" y="204" class="value">2026</text>
+    <text x="638" y="224" class="muted">B.Tech, VRSEC</text>
+
+    <rect x="906" y="144" width="252" height="96" rx="16" class="panel"/>
+    <rect x="906" y="144" width="5" height="96" rx="2.5" fill="#34d399"/>
+    <text x="926" y="170" class="label">STATUS</text>
+    <text x="926" y="204" class="value">Open</text>
+    <text x="926" y="224" class="muted">Early-career opportunities</text>
+  </g>
+
+  <g class="fade" style="animation-delay:.26s">
+    <rect x="42" y="262" width="760" height="292" rx="18" class="panel"/>
+    <text x="66" y="294" class="title">Project Portfolio</text>
+    <text x="66" y="314" class="subtitle">Portfolio work across business intelligence and analytics</text>
+    <line x1="66" y1="332" x2="778" y2="332" stroke="#16243a"/>
+    <text x="66" y="360" class="muted">HR ATTRITION DASHBOARD</text>
+    <rect x="66" y="370" width="660" height="18" rx="9" fill="#132136"/>
+    <rect x="66" y="370" width="620" height="18" rx="9" fill="url(#barYellow)" class="bar" style="animation-delay:.35s"/>
+    <text x="738" y="384" text-anchor="end" class="body" font-size="11" fill="#f2c811">Power BI</text>
+
+    <text x="66" y="418" class="muted">SALES PERFORMANCE EXPLORER</text>
+    <rect x="66" y="428" width="660" height="18" rx="9" fill="#132136"/>
+    <rect x="66" y="428" width="555" height="18" rx="9" fill="url(#barViolet)" class="bar" style="animation-delay:.45s"/>
+    <text x="738" y="442" text-anchor="end" class="body" font-size="11" fill="#a78bfa">Excel</text>
+
+    <text x="66" y="476" class="muted">CUSTOMER INSIGHTS WITH SQL</text>
+    <rect x="66" y="486" width="660" height="18" rx="9" fill="#132136"/>
+    <rect x="66" y="486" width="510" height="18" rx="9" fill="url(#barCyan)" class="bar" style="animation-delay:.55s"/>
+    <text x="738" y="500" text-anchor="end" class="body" font-size="11" fill="#22d3ee">SQL</text>
+
+    <text x="66" y="534" class="muted">HEALTHCARE ACCESS OVERVIEW</text>
+    <rect x="66" y="544" width="660" height="18" rx="9" fill="#132136"/>
+    <rect x="66" y="544" width="450" height="18" rx="9" fill="url(#barGreen)" class="bar" style="animation-delay:.65s"/>
+    <text x="738" y="558" text-anchor="end" class="body" font-size="11" fill="#34d399">Tableau</text>
+  </g>
+
+  <g class="fade" style="animation-delay:.34s">
+    <rect x="820" y="262" width="338" height="292" rx="18" class="panel"/>
+    <text x="844" y="294" class="title">Core Skill Mix</text>
+    <text x="844" y="314" class="subtitle">Business intelligence toolkit</text>
+    <g transform="translate(989 414)">
+      <circle r="78" fill="none" stroke="#132136" stroke-width="24"/>
+      <circle r="78" fill="none" stroke="#f2c811" stroke-width="24" stroke-linecap="round" stroke-dasharray="220 490" class="ring" style="animation-delay:.45s"/>
+      <circle r="78" fill="none" stroke="#8b5cf6" stroke-width="24" stroke-linecap="round" stroke-dasharray="105 490" stroke-dashoffset="-225" class="ring" style="animation-delay:.55s"/>
+      <circle r="78" fill="none" stroke="#22d3ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="78 490" stroke-dashoffset="-335" class="ring" style="animation-delay:.65s"/>
+      <circle r="78" fill="none" stroke="#34d399" stroke-width="24" stroke-linecap="round" stroke-dasharray="52 490" stroke-dashoffset="-418" class="ring" style="animation-delay:.75s"/>
+      <text y="-2" text-anchor="middle" class="value">BI</text>
+      <text y="18" text-anchor="middle" class="muted">TOOLKIT</text>
+    </g>
+    <g transform="translate(844 506)">
+      <circle cx="0" cy="0" r="5" fill="#f2c811"/><text x="14" y="4" class="body" font-size="12">Power BI</text>
+      <circle cx="0" cy="22" r="5" fill="#8b5cf6"/><text x="14" y="26" class="body" font-size="12">DAX and modeling</text>
+      <circle cx="118" cy="0" r="5" fill="#22d3ee"/><text x="132" y="4" class="body" font-size="12">SQL</text>
+      <circle cx="118" cy="22" r="5" fill="#34d399"/><text x="132" y="26" class="body" font-size="12">Excel and Tableau</text>
+    </g>
+  </g>
+
+  <g class="fade" style="animation-delay:.42s">
+    <rect x="42" y="574" width="1116" height="112" rx="18" class="panel"/>
+    <text x="66" y="602" class="title" font-size="17">Current Focus</text>
+    <text x="66" y="620" class="muted">Building practical dashboards and reporting workflows</text>
+
+    <text x="330" y="600" class="muted">DAX</text>
+    <rect x="330" y="610" width="170" height="10" rx="5" fill="#132136"/>
+    <rect x="330" y="610" width="140" height="10" rx="5" fill="url(#barYellow)" class="bar" style="animation-delay:.5s"/>
+
+    <text x="536" y="600" class="muted">DATA MODELING</text>
+    <rect x="536" y="610" width="170" height="10" rx="5" fill="#132136"/>
+    <rect x="536" y="610" width="136" height="10" rx="5" fill="url(#barViolet)" class="bar" style="animation-delay:.6s"/>
+
+    <text x="742" y="600" class="muted">POWER QUERY</text>
+    <rect x="742" y="610" width="170" height="10" rx="5" fill="#132136"/>
+    <rect x="742" y="610" width="144" height="10" rx="5" fill="url(#barCyan)" class="bar" style="animation-delay:.7s"/>
+
+    <text x="948" y="600" class="muted">DASHBOARD DESIGN</text>
+    <rect x="948" y="610" width="170" height="10" rx="5" fill="#132136"/>
+    <rect x="948" y="610" width="156" height="10" rx="5" fill="url(#barGreen)" class="bar" style="animation-delay:.8s"/>
+
+    <rect x="330" y="642" width="788" height="26" rx="13" fill="#0a1424" stroke="#1b2b44"/>
+    <text x="346" y="659" class="muted">Seeking Data Analyst, Power BI Developer, or Business Intelligence Developer roles</text>
+    <rect x="1082" y="648" width="8" height="14" rx="2" fill="#f2c811" class="caret"/>
+  </g>
+
+  <text x="600" y="704" text-anchor="middle" class="muted">Power BI dashboard-inspired profile showcase</text>
+</svg>

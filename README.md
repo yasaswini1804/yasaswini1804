@@ -1,7 +1,9 @@
-<h1 align="center">Vanukuru Venkata Sai Yasaswini</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07101E,50:4C1D95,100:F2C811&height=210&section=header&text=Yasaswini%20Analytics&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Power%20BI%20Developer%20%7C%20Data%20Analyst&descAlignY=60&descSize=17" alt="Yasaswini Analytics animated header" width="100%" />
+</p>
 
 <p align="center">
-  <strong>Data Analyst | Power BI Developer | Business Intelligence Developer</strong>
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1100&color=F2C811&center=true&vCenter=true&width=820&lines=Power+BI+Developer;Data+Analyst;Business+Intelligence+Developer;Dashboard+Design+and+Data+Storytelling" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -11,6 +13,20 @@
   <a href="https://github.com/yasaswini1804">
     <img src="https://img.shields.io/badge/GitHub-yasaswini1804-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <img src="https://img.shields.io/badge/Location-Andhra%20Pradesh%2C%20India-7C3AED?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to-2026%20Opportunities-059669?style=for-the-badge" alt="Open to 2026 opportunities" />
+</p>
+
+<p align="center">
+  <img src="assets/powerbi-dashboard.svg" alt="Animated Power BI portfolio dashboard" width="100%" />
+</p>
+
+<p align="center">
+  <a href="#about-me">About</a> &nbsp;|&nbsp;
+  <a href="#technical-skills">Skills</a> &nbsp;|&nbsp;
+  <a href="#featured-portfolio-work">Projects</a> &nbsp;|&nbsp;
+  <a href="#education">Education</a> &nbsp;|&nbsp;
+  <a href="#contact">Contact</a>
 </p>
 
 ---
@@ -20,10 +36,6 @@
 I am a B.Tech graduate in Electronics and Instrumentation Engineering from VR Siddhartha Engineering College, graduating in 2026. I am building my career in business intelligence and data analytics, with a focus on clear reporting, reliable data models, and dashboards that help people make better decisions.
 
 I work with **Power BI, DAX, data modeling, Power Query, SQL, Advanced Excel, and Tableau**. I am currently looking for opportunities as a **Data Analyst, Power BI Developer, or Business Intelligence Developer**.
-
-- Location: Andhra Pradesh, India
-- Graduation: 2026
-- Open to entry-level and early-career opportunities
 
 ---
 
@@ -49,25 +61,32 @@ I work with **Power BI, DAX, data modeling, Power Query, SQL, Advanced Excel, an
 
 ## Featured Portfolio Work
 
-### HR Attrition Dashboard
-Interactive Power BI dashboard for reviewing workforce status across departments, with total, active, and left employee metrics plus department-level attrition comparisons.
-
-`Power BI` `DAX` `Data Modeling`
-
-### Sales Performance Explorer
-Excel-based analysis workflow for cleaning sales data, exploring revenue trends, and presenting performance through Pivot Tables and charts.
-
-`Advanced Excel` `Power Query` `Pivot Tables`
-
-### Customer Insights with SQL
-SQL analysis covering joins, subqueries, grouping, and aggregate functions to prepare customer-level metrics for reporting.
-
-`SQL` `Joins` `Subqueries` `Aggregations`
-
-### Healthcare Access Overview
-Tableau visualization concept exploring healthcare access across locations and facility types using maps, comparative bars, and categorical summaries.
-
-`Tableau` `Data Visualization`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>HR Attrition Dashboard</h3>
+      <p>Interactive Power BI dashboard for reviewing workforce status across departments, with total, active, and left employee metrics plus department-level attrition comparisons.</p>
+      <p><code>Power BI</code> <code>DAX</code> <code>Data Modeling</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Sales Performance Explorer</h3>
+      <p>Excel-based analysis workflow for cleaning sales data, exploring revenue trends, and presenting performance through Pivot Tables and charts.</p>
+      <p><code>Advanced Excel</code> <code>Power Query</code> <code>Pivot Tables</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Customer Insights with SQL</h3>
+      <p>SQL analysis covering joins, subqueries, grouping, and aggregate functions to prepare customer-level metrics for reporting.</p>
+      <p><code>SQL</code> <code>Joins</code> <code>Subqueries</code> <code>Aggregations</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Healthcare Access Overview</h3>
+      <p>Tableau visualization concept exploring healthcare access across locations and facility types using maps, comparative bars, and categorical summaries.</p>
+      <p><code>Tableau</code> <code>Data Visualization</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -85,13 +104,18 @@ VR Siddhartha Engineering College (VRSEC) | 2022 - 2026
 
 ---
 
-## Connect
+## Contact
 
-- Email: [yasaswinivanukuru05@gmail.com](mailto:yasaswinivanukuru05@gmail.com)
-- GitHub: [github.com/yasaswini1804](https://github.com/yasaswini1804)
-
----
+<p align="center">
+  <a href="mailto:yasaswinivanukuru05@gmail.com">
+    <img src="https://img.shields.io/badge/Start%20a%20Conversation-yasaswinivanukuru05%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Yasaswini" />
+  </a>
+</p>
 
 <p align="center">
   <em>Turning data into clear, decision-ready reporting.</em>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2C811,50:4C1D95,100:07101E&height=110&section=footer" alt="Animated footer" width="100%" />
 </p>
